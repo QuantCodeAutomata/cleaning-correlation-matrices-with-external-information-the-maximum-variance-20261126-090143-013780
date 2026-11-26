@@ -1,0 +1,8 @@
+{
+  "n_assets": 24,
+  "n_groups": 3,
+  "n_samples": 100,
+  "n_obs_per_sample": 150,
+  "seed": 20261126,
+  "reference_date_used": "2018-12-28 00:00:00"
+}

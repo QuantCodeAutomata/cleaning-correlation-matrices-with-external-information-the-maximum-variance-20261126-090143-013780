@@ -1,0 +1,33 @@
+{
+  "n_assets": 24,
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "EWJ",
+    "EWG",
+    "EWU",
+    "EWQ",
+    "EWA",
+    "EWC",
+    "EEM",
+    "EWY",
+    "EWT",
+    "TLT",
+    "IEF",
+    "SHY",
+    "IEI",
+    "BWX",
+    "FXE",
+    "FXY",
+    "FXB",
+    "FXC",
+    "FXF",
+    "FXA",
+    "UUP"
+  ],
+  "requested_start": "1985-05-08",
+  "requested_end": "2018-12-31",
+  "realized_common_start": "2007-10-11 00:00:00",
+  "realized_end": "2018-12-31 00:00:00"
+}
