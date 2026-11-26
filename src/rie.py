@@ -5,13 +5,13 @@ Custom implementation of the nonlinear-shrinkage RIE of Bun, Bouchaud & Potters
 Physics Reports; 2017 review), cited in the paper's Introduction and Sections
 2-4 as the benchmark the MaxVar estimator is compared with.
 
-skfolio was checked first (Context7, `skfolio.moments.DenoiseCovariance`): it
-only performs eigenvalue clipping against the Marchenko-Pastur edge, which
-keeps the noisy bulk eigenvalues unchanged rather than applying the nonlinear
-shrinkage transform of Bun et al. pyportfolioopt and scikit-learn only offer
-Ledoit-Wolf *linear* shrinkage. None of the available libraries implement the
-RIE as specified by the paper, so it is implemented here from the numerical
-recipe of Bun, Bouchaud & Potters (2017 review, Sec. 4.2, Eq. (4.14)-(4.18)):
+`skfolio.moments.DenoiseCovariance` only performs eigenvalue clipping against
+the Marchenko-Pastur edge, which keeps the noisy bulk eigenvalues unchanged
+rather than applying the nonlinear shrinkage transform of Bun et al.
+pyportfolioopt and scikit-learn only offer Ledoit-Wolf *linear* shrinkage.
+None of the available libraries implement the RIE as specified by the paper,
+so it is implemented here from the numerical recipe of Bun, Bouchaud &
+Potters (2017 review, Sec. 4.2, Eq. (4.14)-(4.18)):
 for each empirical eigenvalue lambda_i, the cleaned eigenvalue is
 
     xi_i = lambda_i / |1 - q + q * lambda_i * s_n(lambda_i - i*eta)|^2
